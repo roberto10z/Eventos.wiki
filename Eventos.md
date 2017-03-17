@@ -18,8 +18,8 @@ Ele sera utilizado em criação de eventos.
 Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
-![](https://drive.google.com/file/d/0B_QAFFVtWacneVIxNHF6SlBhLTA/view?usp=sharing)
-![](https://lh6.googleusercontent.com/3v0EikkYGnukDreum9rEIoO87uKXL_PC52JszmCkpUaPs8jQ1DYZemv-JCvfkONyw-bas8PqZvmUURs=w1317-h673)
+
+![](https://lh4.googleusercontent.com/FJTIyJUa1lfLxn-9M1yqlgwADWJ7EQXg1_uFOHP__E0mXEd27WYS-7sp2d0lqXPiQe58bqOZJfZeqOE=w1920-h925)
 
 
 
