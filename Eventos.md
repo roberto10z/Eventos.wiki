@@ -49,6 +49,7 @@ Esta seção abrange os cenários de caso de uso do sistema. Permitindo assim a 
 2.2. Quais são as fronteiras do sistema?
 
 2.3. Quais são os Casos de Uso do sistema?
+![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17361365_1291770077580263_364757971_n.jpg?oh=ab2d8393b8eab930b68ee6844ddaaadf&oe=58CEE26E)
 
 2.4. Quais são as relações entre os Atores e Casos de Uso?
 
