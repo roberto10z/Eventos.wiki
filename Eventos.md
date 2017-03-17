@@ -3,14 +3,19 @@
 A finalidade da concepção do sistema é a apresentação da origem do sistema, oferecendo a equipe de desenvolvimento uma visão geral do projeto a ser desenvolvido. Nesta página o Product Owner, pode especificar questões relacionadas ao escopo do projeto.
 
 1.1. Para quem é o sistema?
+Para o publico que procurar gerenciar ou procura um evento
 
 1.2. Que problemas ele resolverá?
-
+O sistema tem como objetivo resolver o problema de falta de gerenciamento, onde poderá se organizar eventos grandes e pequenos.
+ 
 1.3. Onde ele será utilizado?
+Ele sera utilizado pelo publico que procura um evento ou quer criar um evento.
 
 1.4. Quando ele será utilizado?
+Ele sera utilizado em criação de eventos.
 
 1.5. Por que ele é necessário?
+Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
 
