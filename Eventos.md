@@ -18,7 +18,7 @@ Ele sera utilizado em criação de eventos.
 Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
-
+![](https://drive.google.com/file/d/0B_QAFFVtWacneVIxNHF6SlBhLTA/view?usp=sharing)
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
 
 2. Análise da Aplicação
