@@ -23,7 +23,7 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 ![](https://lh4.googleusercontent.com/wEOTZtn7BdkOELRyYYdNQK1WOCsWskEjBTTDrygaFqVQxc8_k9fivT2oAI6pQnMLpolG5GIEtveyyZs=w1920-h925)
 
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17360943_1048368201973926_396013494_n.jpg?oh=9bffa381de1863bfed6f4f7f28eee5bf&oe=58CEFA8F)
+![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17360760_1048368191973927_580113770_n.jpg?oh=43c3170d54ef1f6ffdb0d330c387e125&oe=58CDCE8D)
 
 ![](https://lh6.googleusercontent.com/ayUHsFkfs4V3EwxZNVOOtBiz_sHwdrlkjd3jwqEAYjwbsQNqaGi1MPgA2Ob_mGDYj7-LoUFURcHC-9I=w1920-h925)
 
