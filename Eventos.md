@@ -19,7 +19,7 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
 ![](https://drive.google.com/file/d/0B_QAFFVtWacneVIxNHF6SlBhLTA/view?usp=sharing)
-![](https://drive.google.com/file/d/0B_QAFFVtWacneVIxNHF6SlBhLTA/view?usp=sharing)
+![](https://uploaddeimagens.com.br/imagens/17361148_1048368195307260_383641396_n-jpg)
 
 
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
