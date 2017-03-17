@@ -1,4 +1,4 @@
-![](https://lh6.googleusercontent.com/ayUHsFkfs4V3EwxZNVOOtBiz_sHwdrlkjd3jwqEAYjwbsQNqaGi1MPgA2Ob_mGDYj7-LoUFURcHC-9I=w1920-h925)1. Concepção
+1. Concepção
 
 A finalidade da concepção do sistema é a apresentação da origem do sistema, oferecendo a equipe de desenvolvimento uma visão geral do projeto a ser desenvolvido. Nesta página o Product Owner, pode especificar questões relacionadas ao escopo do projeto.
 
@@ -18,6 +18,8 @@ Ele sera utilizado em criação de eventos.
 Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
+
+![](https://lh5.googleusercontent.com/rtFdLvwvdWeCyKNdrOM4EYwtQakS9C_UNqhYLTDGI8AGssGkYR1lU7ElFWj2CgStn8TghEtJHYQz6QA=w1920-h925)
 
 ![](https://lh6.googleusercontent.com/ayUHsFkfs4V3EwxZNVOOtBiz_sHwdrlkjd3jwqEAYjwbsQNqaGi1MPgA2Ob_mGDYj7-LoUFURcHC-9I=w1920-h925)
 
