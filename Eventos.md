@@ -18,24 +18,12 @@ Ele sera utilizado em criação de eventos.
 Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
+
+
 ![](https://lh6.googleusercontent.com/XxJD_rz1Xj_TmSuXYKUYjIYC5jLjY4qsiD_7j4m5LAcsVsmabyk6N_gNvKwbVehGowobNjFDkkE7Nd8=w1440-h794)
 
-![](https://lh5.googleusercontent.com/rtFdLvwvdWeCyKNdrOM4EYwtQakS9C_UNqhYLTDGI8AGssGkYR1lU7ElFWj2CgStn8TghEtJHYQz6QA=w1920-h925)
-
-![](https://lh4.googleusercontent.com/wEOTZtn7BdkOELRyYYdNQK1WOCsWskEjBTTDrygaFqVQxc8_k9fivT2oAI6pQnMLpolG5GIEtveyyZs=w1920-h925)
-
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17360760_1048368191973927_580113770_n.jpg?oh=43c3170d54ef1f6ffdb0d330c387e125&oe=58CDCE8D)
-
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17361452_1048368208640592_473192316_n.jpg?oh=a268fb3af43b18e86b8afca6dbc058a1&oe=58CEBAD7)
 
 
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17361028_1048368198640593_444538441_n.jpg?oh=7443fec50f546ae1e978e71fbd15ad80&oe=58CE79BD)
-
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17361148_1048368195307260_383641396_n.jpg?oh=753184f0f1797868a46d5f765f10ba31&oe=58CE9E75)
-
-![](https://scontent.fcwb2-2.fna.fbcdn.net/v/t34.0-12/17392056_1048370228640390_768694554_n.jpg?oh=eba846517e113ae3ea9cd1757b8c9a36&oe=58CECB59)
-
-![](https://lh6.googleusercontent.com/ayUHsFkfs4V3EwxZNVOOtBiz_sHwdrlkjd3jwqEAYjwbsQNqaGi1MPgA2Ob_mGDYj7-LoUFURcHC-9I=w1920-h925)
 
 
 
