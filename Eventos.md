@@ -19,12 +19,15 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
 
-
-![](https://lh6.googleusercontent.com/XxJD_rz1Xj_TmSuXYKUYjIYC5jLjY4qsiD_7j4m5LAcsVsmabyk6N_gNvKwbVehGowobNjFDkkE7Nd8=w1440-h794)
-
+![](https://lh5.googleusercontent.com/f3Va0YOhQ8Nt0g_srpNZpcfbhRd6l7HGqB-HntUmkarKwQ4SNMQEyYm61ZU5wNs5jw51HR6cV237DlY=w1440-h745)
+ 
 ![](https://lh4.googleusercontent.com/nt_RhZhek3avMsXtX-QAlRZ75jL3Kqy-W2qS5sN57XLMblJOSU2kD0DnFKlUF_EXkDfO0ZK9mewcKAE=w1440-h794)
 
 ![](https://lh6.googleusercontent.com/UDeY-2jzMdGH6Jn0U_xhDKmsL1Dc55paTB1RnHP27S5r9ZdIg2IK1K9p6VFX--fytHVyej1uBPY3Jbw=w1440-h745)
+
+![](https://lh3.googleusercontent.com/S_o_C3JibKtnaeCv3sRt53wa73K4hMfOTzFuCg5t5u4nh5wgAwc0_BkQCgEF6VsEH1i4YN27LwBpShM=w1440-h745)
+
+![](https://lh3.googleusercontent.com/Uw7V1qAPUeD6JTi4yQlm5FjtTgfq8Hkag9AlbyZaDbzG7h8Pw-0epmtXXMjueEryRXavdyhkvO5oWj4=w1440-h745)
 
 
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
