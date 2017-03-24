@@ -19,7 +19,7 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
 
-![](https://lh5.googleusercontent.com/f3Va0YOhQ8Nt0g_srpNZpcfbhRd6l7HGqB-HntUmkarKwQ4SNMQEyYm61ZU5wNs5jw51HR6cV237DlY=w1440-h745)
+![](https://lh4.googleusercontent.com/Bjhk9NA1i2MRFWECudmR6zjMhoCDcXfQYc63VF1_tkkJFWDQqirwEL0yUhAH6Az5B6EJgOElX8UO6b8=w1440-h745)
  
 ![](https://lh4.googleusercontent.com/nt_RhZhek3avMsXtX-QAlRZ75jL3Kqy-W2qS5sN57XLMblJOSU2kD0DnFKlUF_EXkDfO0ZK9mewcKAE=w1440-h794)
 
