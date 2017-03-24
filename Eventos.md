@@ -24,7 +24,7 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 ![](https://lh4.googleusercontent.com/nt_RhZhek3avMsXtX-QAlRZ75jL3Kqy-W2qS5sN57XLMblJOSU2kD0DnFKlUF_EXkDfO0ZK9mewcKAE=w1440-h794)
 
-
+![](https://lh6.googleusercontent.com/UDeY-2jzMdGH6Jn0U_xhDKmsL1Dc55paTB1RnHP27S5r9ZdIg2IK1K9p6VFX--fytHVyej1uBPY3Jbw=w1440-h745)
 
 
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
