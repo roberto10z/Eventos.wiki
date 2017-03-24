@@ -30,6 +30,8 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 ![](https://lh3.googleusercontent.com/Uw7V1qAPUeD6JTi4yQlm5FjtTgfq8Hkag9AlbyZaDbzG7h8Pw-0epmtXXMjueEryRXavdyhkvO5oWj4=w1440-h745)
 
 
+![](https://scontent.fbfh5-1.fna.fbcdn.net/v/t34.0-12/17361148_1048368195307260_383641396_n.jpg?oh=3610fb88cff9971eb35a433299c231e3&oe=58D68775)
+
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
 
 2. Análise da Aplicação
