@@ -25,6 +25,16 @@ Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 ![](http://i.imgur.com/HaQMb3f.jpg)
 
+![](http://i.imgur.com/34XI02L.jpg)
+
+![](http://i.imgur.com/Bg14umd.jpg)
+
+![](http://i.imgur.com/H6QIpHW.jpg)
+
+![](http://i.imgur.com/Oa6JFGN.jpg)
+
+![](http://i.imgur.com/uGvrA1n.jpg)
+
 Artefatos: Protótipo de Tela (Balsamiq), Narrativa descrição do Problema (Itens de 1.1 a 1.6).
 
 2. Análise da Aplicação
