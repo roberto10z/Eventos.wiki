@@ -65,7 +65,7 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 
 3.1. Quais são as Classes que compõem o domínio da informação?
 
-![](http://i.imgur.com/tHyfoQN.jpg)
+![](http://i.imgur.com/cvzdBjw.png)
 
 3.2. Quais são os principais atributos dessas classes?
 
@@ -76,3 +76,6 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 3.5. Existem relações de herança entre essas classes?
 
 Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Estados.
+
+
+![](http://i.imgur.com/ANzYOC5.jpg)
