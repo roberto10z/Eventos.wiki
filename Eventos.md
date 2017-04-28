@@ -23,7 +23,8 @@ Ele sera utilizado em criação de eventos.
 Ele é necessário para o gerenciamento do evento, do inicio ao fim.
 
 1.6. Como ele funcionará?
-
+Segue abaixo os protótipos das telas de como o sistema funcionara
+  
 ![](http://i.imgur.com/QOK7pM6.jpg)
 
 ![](http://i.imgur.com/rP1wGPu.jpg)
@@ -55,15 +56,9 @@ Esta seção abrange os cenários de caso de uso do sistema. Permitindo assim a 
 
 2.2. Quais são as fronteiras do sistema?
 
-
-
 2.3. Quais são os Casos de Uso do sistema?
 
-![](http://i.imgur.com/JFZ3FA9.jpg)
-
-![](http://i.imgur.com/5cMRjZB.jpg)
-
-os Atores e Casos de Uso?
+2.4. Quais os Atores e Casos de Uso?
 
 2.5. Quais são os fluxos principais e alternativos?
 
@@ -71,13 +66,19 @@ os Atores e Casos de Uso?
 
 Artefatos: Diagrama de Caso de Uso Visão Geral, Especificação de Caso Uso (1 completo), Diagrama de Atividades.
 
+![](http://i.imgur.com/JFZ3FA9.jpg)
+
+![](http://i.imgur.com/5cMRjZB.jpg)
+
+![](http://i.imgur.com/MUBxg57.jpg)
+
 3. Análise de Domínio
 
 A fase de análise de domínio possibilita a criação de modelos relacionados a abstração de conceitos do mundo real que fazem parte do escopo ou domínio do sistema a ser desenvolvido.
 
 3.1. Quais são as Classes que compõem o domínio da informação?
 
-![](http://i.imgur.com/cvzdBjw.png)
+
 
 3.2. Quais são os principais atributos dessas classes?
 
@@ -89,5 +90,8 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 
 Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Estados.
 
+![](http://i.imgur.com/cvzdBjw.png)
 
 ![](http://i.imgur.com/ANzYOC5.jpg)
+
+![](http://i.imgur.com/JhwIQzW.png)
