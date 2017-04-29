@@ -92,6 +92,8 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 
 3.2. Quais são os principais atributos dessas classes?
 
+-CPF para o cliente e CNPJ para o prestador de serviço
+
 3.3. Quais são as associações entre essas classes?
 
 3.4. Quais são as multiplicidades das associações?
