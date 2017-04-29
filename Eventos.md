@@ -4,23 +4,23 @@ A finalidade da concepção do sistema é a apresentação da origem do sistema,
 
 1.1. Para quem é o sistema?
 
-Para o publico que procurar gerenciar ou procura um evento
+-Para pessoas que desejam criar, gerenciar ou procurar um evento.
 
 1.2. Que problemas ele resolverá?
 
-O sistema tem como objetivo resolver o problema de falta de gerenciamento, onde poderá se organizar eventos grandes e pequenos.
+O sistema tem como objetivo facilitar toda a parte de gerenciamento de um evento, dês de sua criação até a sua implementaçao. Proporcionara uma facilidade em questões de evento em geral, seja ele de gran
  
 1.3. Onde ele será utilizado?
 
-Ele sera utilizado pelo publico que procura um evento ou quer criar um evento.
+-Em smartphonea, tabelas e disponíveis móveis em geral.
 
 1.4. Quando ele será utilizado?
 
-Ele sera utilizado em criação de eventos.
+-Será utilizado quando a pessoa sentir a necessidade de participar de algum evento, ou criar o seu proprio.
 
 1.5. Por que ele é necessário?
 
-Ele é necessário para o gerenciamento do evento, do inicio ao fim.
+-Se torna necessário devido a saturação existente nesta área hoje em dia, saturação na qual não existe uma maneira fácil, organizada e rápida de se gerenciar eventos.
 
 1.6. Como ele funcionará?
 Segue abaixo os protótipos das telas de como o sistema funcionara
@@ -56,9 +56,19 @@ Esta seção abrange os cenários de caso de uso do sistema. Permitindo assim a 
 
 2.2. Quais são as fronteiras do sistema?
 
+-Relacionamento com os prestadores de serviços
+
 2.3. Quais são os Casos de Uso do sistema?
 
+-Caso de uso visão geral
+-Caso de uso comprar ingresso
+-Caso de uso criar evento
+
 2.4. Quais os Atores e Casos de Uso?
+
+-Cliente
+-Responsável evento
+-Prestadora de serviços
 
 2.5. Quais são os fluxos principais e alternativos?
 
