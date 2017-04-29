@@ -88,15 +88,17 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 
 3.1. Quais são as Classes que compõem o domínio da informação?
 
-
+- Evento, ingresso, serviço, cliente evento, responsável evento, pessoa
 
 3.2. Quais são os principais atributos dessas classes?
 
 3.3. Quais são as associações entre essas classes?
 
-3.4. Quais são as multiplicidades das associações
+3.4. Quais são as multiplicidades das associações?
 
 3.5. Existem relações de herança entre essas classes?
+
+- Sim, entre pessoa, cliente evento e responsável evento
 
 Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Estados.
 
