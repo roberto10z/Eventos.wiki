@@ -12,7 +12,7 @@ O sistema tem como objetivo facilitar toda a parte de gerenciamento de um evento
  
 1.3. Onde ele será utilizado?
 
--Em smartphonea, tabelas e disponíveis móveis em geral.
+-Em smartphones, tablets e dispositiveis móveis em geral.
 
 1.4. Quando ele será utilizado?
 
