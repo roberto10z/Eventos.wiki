@@ -104,7 +104,7 @@ A fase de análise de domínio possibilita a criação de modelos relacionados a
 
 Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Estados.
 
-![](http://i.imgur.com/cvzdBjw.png)
+![](http://i.imgur.com/pRy8KBF.jpg)
 
 ![](http://i.imgur.com/ANzYOC5.jpg)
 
