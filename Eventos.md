@@ -109,3 +109,8 @@ Artefatos: Diagrama de Classes, Diagrama de Objetos, Diagrama de Máquina de Est
 ![](http://i.imgur.com/ANzYOC5.jpg)
 
 ![](http://i.imgur.com/JhwIQzW.png)
+
+![](http://i.imgur.com/pd7w6hA.jpg)
+
+![](http://i.imgur.com/scQsslZ.jpg)
+
